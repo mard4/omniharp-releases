@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="art/banner.svg" width="100%" alt="OmniHarp: a cream instrument panel with rows of pastel chord buttons and a twelve-string harp. It plays C, A minor, F and G, strumming the strings on each chord.">
+<img src="art/banner.png" width="100%" alt="OmniHarp: a dark instrument panel with three rows of chord buttons, C major lit in liquid metal, and a silver twelve-string harp.">
 
 ### Press a chord. Run a finger across the strings.
 An Omnichord-inspired instrument for your DAW
@@ -13,10 +13,10 @@ An Omnichord-inspired instrument for your DAW
 
 <br>
 
-<a href="https://martidan.gumroad.com/l/omniharp"><img src="art/download-macos.svg" width="400" alt="Download for macOS: VST3, AU and Standalone, macOS 12 or later"></a>
-<a href="https://martidan.gumroad.com/l/omniharp"><img src="art/download-windows.svg" width="400" alt="Download for Windows: VST3 and Standalone, 64-bit"></a>
+<a href="https://martidan.gumroad.com/l/omniharp"><img src="art/download-macos.png" width="400" alt="Download for macOS: VST3, AU and Standalone, macOS 12 or later"></a>
+<a href="https://martidan.gumroad.com/l/omniharp"><img src="art/download-windows.png" width="400" alt="Download for Windows: VST3 and Standalone, 64-bit"></a>
 
-<img src="art/divider.svg" width="220" alt="">
+<img src="art/divider.png" width="220" alt="">
 
 </div>
 
@@ -75,9 +75,9 @@ OmniHarp quietly records everything you play. Drag the MIDI TAKE tile onto a tra
 </tr>
 </table>
 
-<img src="art/omniharp.png" width="100%" alt="The OmniHarp plugin window: power, sound and chorus controls, six rhythms, 27 chord buttons, a Chord Computer, take tiles and a twelve-string harp.">
+<img src="art/omniharp.png" width="100%" alt="The OmniHarp plugin window in its liquid-metal look: power, sound and chorus controls, six rhythms, 27 chord buttons, a Chord Computer, take tiles and a twelve-string harp.">
 
-<div align="center"><img src="art/divider.svg" width="220" alt=""></div>
+<div align="center"><img src="art/divider.png" width="220" alt=""></div>
 
 ## Install
 
@@ -106,12 +106,12 @@ OmniHarp quietly records everything you play. Drag the MIDI TAKE tile onto a tra
 
 </details>
 
-<div align="center"><img src="art/divider.svg" width="220" alt=""></div>
+<div align="center"><img src="art/divider.png" width="220" alt=""></div>
 
 ## Play it
 
 <div align="center">
-<img src="art/keys.svg" width="100%" alt="Computer keyboard map. Major chords: Q W E R T Y U I O. Minor chords: A S D F G H J K L. 7th chords: Z X C V B N M comma period, for the keys E flat, B flat, F, C, G, D, A, E and B. Strumplate: 1 2 3 4 5 6 7 8 9 0 minus equals.">
+<img src="art/keys.png" width="100%" alt="Computer keyboard map. Major chords: Q W E R T Y U I O. Minor chords: A S D F G H J K L. 7th chords: Z X C V B N M comma period, for the keys E flat, B flat, F, C, G, D, A, E and B. Strumplate: 1 2 3 4 5 6 7 8 9 0 minus equals.">
 </div>
 
 In a DAW, your typing usually goes to the DAW instead of the plugin, so use the mouse or MIDI there. Click the **OH** crown on the harp for the full guide.
@@ -131,7 +131,7 @@ In a DAW, your typing usually goes to the DAW instead of the plugin, so use the 
 
 Some DAWs, Ableton Live among them, send every note on channel 1, so the two channel-based rows won't work there.
 
-<div align="center"><img src="art/divider.svg" width="220" alt=""></div>
+<div align="center"><img src="art/divider.png" width="220" alt=""></div>
 
 ## Good to know
 
