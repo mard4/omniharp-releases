@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="art/banner.png" width="100%" alt="OmniHarp: a dark instrument panel with three rows of chord buttons, C major lit in liquid metal, and a silver twelve-string harp.">
+<img src="art/banner.gif" width="100%" alt="OmniHarp: a dark instrument panel with three rows of chord buttons and a silver twelve-string harp. It plays C, A minor, F and G, the chord button lighting up in moving liquid metal and the strings strumming on each chord.">
 
 ### Press a chord. Run a finger across the strings.
 An Omnichord-inspired instrument for your DAW
