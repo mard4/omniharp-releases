@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="art/banner.gif" width="100%" alt="OmniHarp: a dark instrument panel with three rows of chord buttons and a silver twelve-string harp. It plays C, A minor, F and G, the chord button lighting up in moving liquid metal and the strings strumming on each chord.">
+<img src="art/banner.gif" width="100%" alt="The OmniHarp window being played: C and A minor strummed across the strings in the dot display, then the Pattern, the drums and the effects.">
 
 ### Press a chord. Run a finger across the strings.
 An Omnichord-inspired instrument for your DAW
@@ -16,68 +16,48 @@ An Omnichord-inspired instrument for your DAW
 <a href="https://martidan.gumroad.com/l/omniharp"><img src="art/download-macos.png" width="400" alt="Download for macOS: VST3, AU and Standalone, macOS 12 or later"></a>
 <a href="https://martidan.gumroad.com/l/omniharp"><img src="art/download-windows.png" width="400" alt="Download for Windows: VST3 and Standalone, 64-bit"></a>
 
-<img src="art/divider.png" width="220" alt="">
-
 </div>
 
 ## What's inside
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  
-**27 chords, and a few more**<br>
-Major, minor and 7th in nine keys. Hold two buttons in a column for the OM-84's maj7, m7 and dim.
+### Chords and strings
 
-</td>
-<td width="50%" valign="top">
+<img src="art/keys.png" width="100%" alt="The chord keys: major, minor and 7th in nine keys, each with its computer key, beside the ribbed strumplate, the tabs and the volume knobs.">
 
-**A harp that follows you**<br>
-Twelve strings, always in the key of your chord. Click one, drag across them to strum, or play them over MIDI.
+- **27 chords:** major, minor and 7th in nine keys. Hold two keys in a column for the OM-84's maj7, m7 and dim.
+- **Twelve strings that follow your chord.** Drag across them in the display, or up and down the ribbed plate.
+- **Layers:** hold up to four chords from different columns, and the strings play all of their notes.
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+### Arp and Pattern
 
-**Six rhythms**<br>
-Rock, Waltz, Slow Rock, Latin, Fox Trot and Swing. Start them with your next chord, or lock them to your song's tempo with BPM.
+<img src="art/pattern.png" width="100%" alt="The Pattern in the display: sixteen steps of notes with accents and slides, beside the twelve strings.">
 
-</td>
-<td valign="top">
+- **Arp** runs through the chord's strings: up, down, up and down, at random or as a strum.
+- **Pattern** writes a 16-step line in your chord, in eight styles from Acid to Stabs, with six sounds. Click its steps to change notes, accents and slides.
+- They can run together, and both follow every chord you press.
 
-**Layered chords**<br>
-Hold up to four chords from different columns at once, and the strings play all of their notes.
+### Rhythm
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<img src="art/rhythm.png" width="100%" alt="The drum steps in the display: kick, snare, rim, tom, hat, open hat and cymbal over sixteen steps.">
 
-**Chord Computer**<br>
-Record a progression, then step through it one chord at a time with a single key. It's saved with your project.
+- **Six Omnichord rhythms:** Rock, Waltz, Slow Rock, Latin, Fox Trot and Swing.
+- **Eight patterns of your own,** starting with Techno, Minimal, R&B, Slow Jam, DnB, Jungle and Hip Hop. Click any step to change it.
+- **Six kits:** OM-27, 808, 909, 606, CR-78 and Lo-fi.
 
-</td>
-<td valign="top">
+### Effects and macros
 
-**Wobbly tape, if you want it**<br>
-Chorus and vibrato with Rate, Depth, Mix and Width, plus Sustain and a ±12 semitone Transpose.
+<img src="art/effects.png" width="100%" alt="The effects in the display as six columns: chorus, delay, reverb, filter, drive and pump.">
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+- **Chorus, delay, reverb, filter, drive and pump** for each instrument: harp, Arp, Pattern, chords and drums. Pick one, or Shift-click for several.
+- **Four macro knobs** that each move several controls at once. Press **Assign** to link your own.
 
-**Drag your takes straight into the DAW**<br>
-OmniHarp quietly records everything you play. Drag the MIDI TAKE tile onto a track for a MIDI clip, or DRUM TAKE for the rhythm as audio. Every take is also saved in `Music/OmniHarp Takes`.
+### Takes
 
-</td>
-</tr>
-</table>
+OmniHarp records everything you play. Drag **MIDI take** onto a track for a MIDI clip, or **Drum take** for the rhythm as audio. Every take is also saved in `Music/OmniHarp Takes`.
 
-<img src="art/omniharp.png" width="100%" alt="The OmniHarp plugin window in its liquid-metal look: power, sound and chorus controls, six rhythms, 27 chord buttons, a Chord Computer, take tiles and a twelve-string harp.">
+<img src="art/graphite.png" width="100%" alt="The whole OmniHarp window in its dark Graphite finish, playing a pattern in E flat minor.">
 
-<div align="center"><img src="art/divider.png" width="220" alt=""></div>
+It comes in two finishes, Aluminium and Graphite (above). Switch in the **•••** menu next to the name.
 
 ## Install
 
@@ -106,15 +86,20 @@ OmniHarp quietly records everything you play. Drag the MIDI TAKE tile onto a tra
 
 </details>
 
-<div align="center"><img src="art/divider.png" width="220" alt=""></div>
-
 ## Play it
 
-<div align="center">
-<img src="art/keys.png" width="100%" alt="Computer keyboard map. Major chords: Q W E R T Y U I O. Minor chords: A S D F G H J K L. 7th chords: Z X C V B N M comma period, for the keys E flat, B flat, F, C, G, D, A, E and B. Strumplate: 1 2 3 4 5 6 7 8 9 0 minus equals.">
-</div>
+| Computer keys | Plays |
+|:---|:---|
+| `Q W E R T Y U I O` | Major chords: E♭ B♭ F C G D A E B |
+| `A S D F G H J K L` | Minor chords, same order |
+| `Z X C V B N M , .` | 7th chords, same order |
+| `1 2 3 4 5 6 7 8 9 0 - =` | Strings 1 to 12 |
 
-In a DAW, your typing usually goes to the DAW instead of the plugin, so use the mouse or MIDI there. Click the **OH** crown on the harp for the full guide.
+In a DAW, your typing usually goes to the DAW instead of the plugin, so use the mouse or MIDI there.
+
+- **Tabs** open a page and switch it on. Click an open one again to switch it off. A dot shows what's on.
+- **At the top:** play and stop, **Sync** (start with your next chord), **BPM** (follow your song's tempo) and **Memory** (chords keep sounding after you let go).
+- **•••** has the full guide and the Chord Computer, which records a chord progression and plays it back one chord at a time.
 
 ### MIDI
 
@@ -123,7 +108,7 @@ In a DAW, your typing usually goes to the DAW instead of the plugin, so use the 
 | 48–59 | Major chords, by root |
 | 36–47 | Minor chords, by root |
 | 24–35 | 7th chords, by root |
-| 60–71 | Strumplate, string 1 to 12 |
+| 60–71 | Strings 1 to 12 |
 | 72 | Chord Computer step |
 | Channel 2, any note | Harp: the chord's closest note |
 | Channel 10, 36–51 | 16 chord pads |
@@ -131,13 +116,12 @@ In a DAW, your typing usually goes to the DAW instead of the plugin, so use the 
 
 Some DAWs, Ableton Live among them, send every note on channel 1, so the two channel-based rows won't work there.
 
-<div align="center"><img src="art/divider.png" width="220" alt=""></div>
-
 ## Good to know
 
 - **Formats:** VST3 and Standalone on both systems, plus Audio Unit on macOS.
 - **Local control port:** while running, OmniHarp listens on a port between 9890 and 9899, on your own computer only, for its optional MCP control.
 - **Problems:** [open an issue](https://github.com/mard4/omniharp-releases/issues) with your system and DAW.
+
 <sub>Runs on Apple Silicon and Intel Macs. <a href="https://github.com/mard4/omniharp-releases/releases">All releases</a></sub>
 
 ## Credits
