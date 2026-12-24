@@ -32,12 +32,21 @@ An Omnichord-inspired instrument for your DAW
 - **Twelve strings that follow your chord.** Drag across them in the display, or up and down the ribbed plate.
 - **Layers:** hold different notes for up to four chords at once, and the strings play all of their notes.
 
+### Sounds
+
+<img src="art/shape.png" width="100%" alt="The chords' shape in the display: a dotted curve rising, settling and fading away, with three points to drag.">
+
+- **The harp:** the OM-27, Glass, Music Box, Kalimba, Electric Piano, Dub Pluck or Rave Pluck. The Arp plays it too.
+- **The chords:** the OM-27, Warm Pad, Dark Pad or Air Pad.
+- **Shape** draws how the chords fade: attack, decay, sustain and release, with tone and movement beside them.
+- **Gate** chops the chords in time, with five patterns or your own sixteen steps.
+
 ### Arp and Pattern
 
 <img src="art/pattern.png" width="100%" alt="The Pattern in the display: sixteen steps of notes with accents and slides, beside the twelve strings.">
 
 - **Arp** runs through the chord's strings: up, down, up and down, at random or as a strum.
-- **Pattern** writes a 16-step line in your chord, in eight styles from Acid to Stabs, with six sounds. Click its steps to change notes, accents and slides.
+- **Pattern** writes a 16-step line in your chord, in ten styles from Acid to Half-time, with eight sounds, Reese and Sub among them. Click its steps to change notes, accents and slides, and drag a note right to hold it.
 - They can run together, and both follow every chord you press.
 
 ### Rhythm
@@ -45,8 +54,9 @@ An Omnichord-inspired instrument for your DAW
 <img src="art/rhythm.png" width="100%" alt="The drum steps in the display: kick, snare, rim, tom, hat, open hat and cymbal over sixteen steps.">
 
 - **Six Omnichord rhythms:** Rock, Waltz, Slow Rock, Latin, Fox Trot and Swing.
-- **Eight patterns of your own,** starting with Techno, Minimal, R&B, Slow Jam, DnB, Jungle and Hip Hop. Click any step to change it.
-- **Six kits:** OM-27, 808, 909, 606, CR-78 and Lo-fi.
+- **Eight patterns of your own,** starting with Techno, Minimal, R&B, Slow Jam, DnB, Jungle and Hip Hop. Six looser ones for techno and drum and bass are in Presets.
+- **Twelve kits:** OM-27, 808, 909, 606, CR-78, Lo-fi, Hard Techno, Warehouse, DnB, Jungle, Trap and Industrial.
+- **Steps that move:** a hit, an accent or a quiet ghost, each with its own chance, roll and timing. **Fill** rolls over the last beat of the bar.
 
 ### Effects and macros
 
