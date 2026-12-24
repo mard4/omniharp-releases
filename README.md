@@ -22,11 +22,15 @@ An Omnichord-inspired instrument for your DAW
 
 ### Chords and strings
 
-<img src="art/keys.png" width="100%" alt="The chord keys: major, minor and 7th in nine keys, each with its computer key, beside the ribbed strumplate, the tabs and the volume knobs.">
+<img src="art/keys.png" width="100%" alt="The compact keys: twelve notes laid out as on a piano, with eight chord types under them, beside the ribbed strumplate, the tabs and the volume sliders.">
 
-- **27 chords:** major, minor and 7th in nine keys. Hold two keys in a column for the OM-84's maj7, m7 and dim.
+<img src="art/all-keys.png" width="100%" alt="All the keys: major, minor and 7th chords in three rows of nine, beside the same strumplate and controls.">
+
+- **Two sets of keys,** picked with the switch at the top:
+  - **Compact:** the notes as on a piano, over eight chord types: maj, min, 7, m7, maj7, 9, dim and aug, so 96 chords. Hold two types and every note plays both, like Cm and C7 together.
+  - **All keys:** one key for each major, minor and 7th on nine notes. Hold two on the same note for maj7, m7 or dim.
 - **Twelve strings that follow your chord.** Drag across them in the display, or up and down the ribbed plate.
-- **Layers:** hold up to four chords from different columns, and the strings play all of their notes.
+- **Layers:** hold different notes for up to four chords at once, and the strings play all of their notes.
 
 ### Arp and Pattern
 
@@ -48,7 +52,8 @@ An Omnichord-inspired instrument for your DAW
 
 <img src="art/effects.png" width="100%" alt="The effects in the display as six columns: chorus, delay, reverb, filter, drive and pump.">
 
-- **Chorus, delay, reverb, filter, drive and pump** for each instrument: harp, Arp, Pattern, chords and drums. Pick one, or Shift-click for several.
+- **Chorus, delay, reverb, filter, drive and pump** for each instrument: harp, Arp, Pattern, chords and drums. Pick one, Shift-click for several, or press Select all.
+- **FX on each instrument's own page** shows its effects right there.
 - **Four macro knobs** that each move several controls at once. Press **Assign** to link your own.
 
 ### Takes
@@ -90,9 +95,11 @@ It comes in two finishes, Aluminium and Graphite (above). Switch in the **••
 
 | Computer keys | Plays |
 |:---|:---|
-| `Q W E R T Y U I O` | Major chords: E♭ B♭ F C G D A E B |
-| `A S D F G H J K L` | Minor chords, same order |
-| `Z X C V B N M , .` | 7th chords, same order |
+| `A S D F G H J`, sharps `W E T Y U` | Compact: the notes C to B |
+| `Z X C V B N M ,` | Compact: maj, min, 7, m7, maj7, 9, dim, aug |
+| `Q W E R T Y U I O` | All keys: major chords, E♭ B♭ F C G D A E B |
+| `A S D F G H J K L` | All keys: minor chords, same order |
+| `Z X C V B N M , .` | All keys: 7th chords, same order |
 | `1 2 3 4 5 6 7 8 9 0 - =` | Strings 1 to 12 |
 
 In a DAW, your typing usually goes to the DAW instead of the plugin, so use the mouse or MIDI there.
@@ -108,6 +115,8 @@ In a DAW, your typing usually goes to the DAW instead of the plugin, so use the 
 | 48–59 | Major chords, by root |
 | 36–47 | Minor chords, by root |
 | 24–35 | 7th chords, by root |
+| 12–23 | 9 chords, by root |
+| 0–11 | Aug chords, by root |
 | 60–71 | Strings 1 to 12 |
 | 72 | Chord Computer step |
 | Channel 2, any note | Harp: the chord's closest note |
