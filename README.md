@@ -38,7 +38,7 @@ An Omnichord-inspired instrument for your DAW
 
 - **The harp:** the OM-27, Glass, Music Box, Kalimba, Electric Piano, Dub Pluck or Rave Pluck. The Arp plays it too.
 - **The chords:** the OM-27, Warm Pad, Dark Pad or Air Pad.
-- **Shape** draws how the chords fade: attack, decay, sustain and release, with tone and movement beside them.
+- **Shape** draws how the chords fade: attack, decay, sustain and release, with tone and movement beside them. **Reset** goes back to the sound's own.
 - **Gate** chops the chords in time, with five patterns or your own sixteen steps.
 
 ### Arp and Pattern
@@ -62,7 +62,7 @@ An Omnichord-inspired instrument for your DAW
 
 <img src="art/effects.png" width="100%" alt="The effects in the display as six columns: chorus, delay, reverb, filter, drive and pump.">
 
-- **Chorus, delay, reverb, filter, drive and pump** for each instrument: harp, Arp, Pattern, chords and drums. Pick one, Shift-click for several, or press Select all.
+- **Chorus, delay, reverb, filter, drive and pump** for each instrument: harp, Arp, Pattern, chords and drums. Pick one, Shift-click for several, or press Select all. **Reset** takes their effects off.
 - **FX on each instrument's own page** shows its effects right there.
 - **Four macro knobs** that each move several controls at once. Press **Assign** to link your own.
 
