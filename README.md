@@ -101,40 +101,6 @@ It comes in two finishes, Aluminium and Graphite (above). Switch in the **••
 
 </details>
 
-## Play it
-
-| Computer keys | Plays |
-|:---|:---|
-| `A S D F G H J`, sharps `W E T Y U` | Compact: the notes C to B |
-| `Z X C V B N M ,` | Compact: maj, min, 7, m7, maj7, 9, dim, aug |
-| `Q W E R T Y U I O` | All keys: major chords, E♭ B♭ F C G D A E B |
-| `A S D F G H J K L` | All keys: minor chords, same order |
-| `Z X C V B N M , .` | All keys: 7th chords, same order |
-| `1 2 3 4 5 6 7 8 9 0 - =` | Strings 1 to 12 |
-
-In a DAW, your typing usually goes to the DAW instead of the plugin, so use the mouse or MIDI there.
-
-- **Tabs** open a page and switch it on. Click an open one again to switch it off. A dot shows what's on.
-- **At the top:** play and stop, **Sync** (start with your next chord), **BPM** (follow your song's tempo) and **Memory** (chords keep sounding after you let go).
-- **•••** has the full guide and the Chord Computer, which records a chord progression and plays it back one chord at a time.
-
-### MIDI
-
-| Notes | Plays |
-|:---|:---|
-| 48–59 | Major chords, by root |
-| 36–47 | Minor chords, by root |
-| 24–35 | 7th chords, by root |
-| 12–23 | 9 chords, by root |
-| 0–11 | Aug chords, by root |
-| 60–71 | Strings 1 to 12 |
-| 72 | Chord Computer step |
-| Channel 2, any note | Harp: the chord's closest note |
-| Channel 10, 36–51 | 16 chord pads |
-| CC 70–77 | Knobs |
-
-Some DAWs, Ableton Live among them, send every note on channel 1, so the two channel-based rows won't work there.
-
 ## Good to know
 
 - **Formats:** VST3 and Standalone on both systems, plus Audio Unit on macOS.
